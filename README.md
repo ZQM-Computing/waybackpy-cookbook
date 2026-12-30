@@ -27,6 +27,10 @@ A **waybackpy cookbook** — Wayback Machine queries and archiving from Python. 
 
 Researchers who query archived pages and save new snapshots programmatically.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
