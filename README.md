@@ -31,6 +31,8 @@ Researchers who query archived pages and save new snapshots programmatically.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For querying captures, reading history critically, and citing snapshots, see [docs/archive-research-workflow.md](docs/archive-research-workflow.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
